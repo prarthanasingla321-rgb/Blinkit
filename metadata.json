@@ -1,0 +1,11 @@
+{
+  "name": "Remix: Smarter BlinkIt",
+  "description": "Smarter BlinkIt is an AI-powered local marketplace that features dual-login with simulated face recognition, barcode inventory scanning, semantic smart-search, recipe-agent cart auto-filling, smart cart splitting across shops, a neo4j-like graph similarity recommender, and prediction maps.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
